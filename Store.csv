@@ -1,0 +1,33 @@
+StoreID,Store_Name,Store_Status,Store_Status_Date,CreatedDate,CreatedBy,CreatedProgram,UpdatedDate,UpdatedBy,UpdatedProgram
+10001,7?Eleven Lewisville Main,open,3/12/2015,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10002,7?Eleven Valley Ranch,temporarily closed,7/19/2023,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10003,7?Eleven Plano East,open,11/5/2014,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10004,7?Eleven Dallas Uptown,closed,1/22/2020,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10005,7?Eleven Carrollton Square,open,9/30/2013,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10006,7?Eleven Irving Heights,open,4/14/2018,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10007,7?Eleven Frisco Ridge,Open,6/1/2019,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10008,7?Eleven Denton North,open,2/18/2012,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10009,7?Eleven Grapevine Lakeview,temporarily closed,12/9/2022,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10010,7?Eleven Coppell West,open,8/25/2020,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10011,7?Eleven Richardson Central,closed,5/17/2011,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10012,7?Eleven Garland Meadows,open,10/3/2013,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10013,7?Eleven Mesquite Parkway,open,6/27/2014,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10014,7?Eleven Arlington Stadium,Open,3/11/2016,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10015,7?Eleven Fort Worth Southside,open,9/8/2017,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10016,7?Eleven Hurst Plaza,open,12/20/2018,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10017,7?Eleven Euless Crossroads,closed,7/2/2010,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10018,7?Eleven Bedford Oaks,open,3/15/2019,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10019,7?Eleven Flower Mound Trails,open,1/5/2021,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10020,7?Eleven Highland Village,temporarily closed,11/29/2023,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10021,7?Eleven The Colony Lakeshore,open,4/7/2015,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10022,7?Eleven Little Elm Bay,open,8/13/2016,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10023,7?Eleven Prosper Gateway,closed,2/26/2017,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10024,7?Eleven Allen Creek,open,5/30/2018,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10025,7?Eleven McKinney Historic,open,10/12/2019,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10026,7?Eleven Addison Beltline,Open,1/19/2013,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10027,7?Eleven Farmers Branch,open,4/23/2014,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10028,7?Eleven Lake Dallas Marina,open,9/14/2015,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10029,7?Eleven Roanoke Crossing,temporarily closed,12/1/2022,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10030,7?Eleven Keller Springs,open,7/21/2017,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10031,7?Eleven Southlake Town Center,open,2/10/2020,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
+10032,7?Eleven Trophy Club,open,6/18/2021,9/21/2026 11:00,fabric_user,StoreDataLoadJob,9/21/2026 11:00,fabric_user,StoreDataLoadJob
