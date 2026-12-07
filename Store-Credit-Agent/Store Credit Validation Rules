@@ -1,0 +1,27 @@
+Store Credit Validation Rules
+These rules define how Store Credit should be calculated and validated in Microsoft Fabric Warehouse.
+________________________________________
+Rule 1: Referential Integrity
+Each StoreID, ItemID, and DealID in the Sales table must exist in the corresponding Store, Item_Master, and Deals tables. If any reference is missing, Store Credit should not be created.
+________________________________________
+Rule 2: Skip Missing References
+If a StoreID in Sales does not exist in Store, or an ItemID does not exist in Item_Master, or a DealID does not exist in Deals, then Store Credit should not be calculated.
+________________________________________
+Rule 3: Store Status Validation
+The Store must be Open at the time of the sale. If the Store status is not "Open" on the TransactionDate, Store Credit should not be created.
+________________________________________
+Rule 4: Deal Validity
+The Deal must be valid at the time of the sale:
+• If DealEndDate is NULL → the deal is valid.
+• If DealEndDate is in the future → the deal is valid.
+• If DealEndDate is past → the deal is invalid.
+Store Credit should only be calculated if the deal is valid.
+________________________________________
+Rule 5: Item-Store Relationship
+Each Item in Sales must have a valid relationship with the Store in the Item_Location table. If the Item is not associated with the Store, Store Credit should not be calculated.
+________________________________________
+Implementation Notes
+• Use INNER JOINs to enforce referential integrity.
+• Validate Store status and Deal validity with conditional checks.
+• Ensure Item-Store relationships exist before calculating credits.
+• Credits can be calculated as Quantity × DiscountAmount or other business-defined formulas.
